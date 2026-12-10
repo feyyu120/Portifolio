@@ -1,7 +1,7 @@
 
 # You can check the webpage it's live now!
 
-https://feysel-yassin.vercel.app/
+https://www.feysel-yassin.tech/
 
 ## TeckStack
   ### React + Vite
