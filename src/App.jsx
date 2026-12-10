@@ -1,14 +1,15 @@
 import { useState, useEffect } from 'react';
-import profile from "./assets/profile3.png";
+import profile from "./assets/profile.jpg";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 
 import {
   FaGithub, FaInstagram, FaTelegramPlane, FaEnvelope,
-  FaLaptopCode, FaServer, FaCode, FaJava, FaDatabase, FaLeaf, FaCalendarAlt
+  FaLaptopCode, FaServer, FaCode, FaJava
 } from 'react-icons/fa';
 import {
-  SiReact, SiNodedotjs, SiExpress, SiPython, SiCplusplus, SiHtml5, SiCss, SiMongodb
+  SiReact, SiPython, SiCplusplus, SiHtml5, SiCss,
+  SiGo, SiGin, SiPostgresql
 } from 'react-icons/si';
 
 function App() {
@@ -125,7 +126,7 @@ function App() {
             {/* Left Text Content */}
             <div className="space-y-8 text-center md:text-left">
               <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-none tracking-[-3px] text-white">
-                Full-Stack <span className="text-emerald-400 block">Developer</span>
+                Software <span className="text-emerald-400 block">Engineer</span>
               </h1>
 
               <div className="max-w-lg mx-auto md:mx-0">
@@ -150,7 +151,7 @@ function App() {
                   transition={{ delay: 1, duration: 0.8 }}
                   className="mt-6 text-lg md:text-xl text-zinc-400"
                 >
-                  Specializing in modern web development and mobile app development.
+                  Specializing in Backend and mobile app Engineering.
                 </motion.p>
               </div>
 
@@ -205,11 +206,11 @@ function App() {
                 </h2>
                 <div className="space-y-6 text-zinc-300 text-lg md:text-xl leading-relaxed">
                   <p>
-                    I am a passionate Full-Stack Developer with a strong foundation in building modern web and mobile applications.
-                    My journey in technology is driven by a desire to create impactful digital experiences that solve real-world problems.
+                    I am a Software Engineer and technology entrepreneur passionate about building innovative solutions and turning business ideas into valuable ventures.
+My interests go beyond software development. 
                   </p>
                   <p>
-                    I am a detail-oriented developer who values clean code and seamless user experiences. I am always eager to learn new technologies and improve my skills to deliver high-quality solutions.
+                   I enjoy identifying business opportunities, understanding market problems, exploring new technologies, and developing ideas that can create real value.
                   </p>
                   <div className="pt-6 grid grid-cols-2 gap-6">
                     <div>
@@ -217,7 +218,7 @@ function App() {
                       <p className="text-zinc-500 text-sm">Years Experience</p>
                     </div>
                     <div>
-                      <h4 className="text-emerald-400 font-bold text-2xl">5+</h4>
+                      <h4 className="text-emerald-400 font-bold text-2xl">9+</h4>
                       <p className="text-zinc-500 text-sm">Projects Completed</p>
                     </div>
                   </div>
@@ -252,7 +253,7 @@ function App() {
                   What I Do
                 </h3>
                 <p className="text-zinc-400">
-                  Specializing in React, Node.js, and Mobile development, I bring ideas to life from concept to deployment.
+                  Specializing in Backend Engineering(GO + Gin) and Mobile development, I bring ideas to life from concept to deployment.
                 </p>
               </div>
             </motion.div>
@@ -264,7 +265,7 @@ function App() {
       <section id="skills" className="py-20 md:py-24 bg-zinc-950">
         <div className="max-w-screen-2xl mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
-            <span className="px-5 py-2 bg-emerald-900/50 text-emerald-400 text-sm font-mono tracking-[3px] rounded-full">TECHNICAL EXPERTISE</span>
+            
             <h2 className="text-4xl md:text-5xl font-bold mt-6">Skills and Technologies I Use</h2>
           </div>
 
@@ -288,9 +289,9 @@ function App() {
               <h3 className="text-center text-3xl md:text-4xl font-semibold mb-3">Backend Development</h3>
               <p className="text-center text-emerald-300 text-sm mb-8">Scalable server &amp; API systems</p>
               <div className="flex flex-wrap justify-center gap-3">
-                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</div>
-                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</div>
-                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><FaDatabase /> MongoDB</div>
+                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiGo /> Go</div>
+                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiGin /> Gin</div>
+                <div className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiPostgresql /> PostgreSQL</div>
               </div>
             </div>
 
@@ -316,103 +317,42 @@ function App() {
       <section id="projects" className="py-20 md:py-24 bg-black">
         <div className="max-w-screen-2xl mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
-            <span className="px-5 py-2 bg-emerald-900/50 text-emerald-400 text-sm font-mono tracking-[3px] rounded-full">FEATURED WORK</span>
-            <h2 className="text-4xl md:text-5xl font-bold mt-6">Projects I Built</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">Projects I Built</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Project Cards remain the same but with better mobile padding */}
-            {/* Project 1: Lost & Found */}
             <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
-              <div className="h-64 bg-gradient-to-br from-emerald-950 to-black flex items-center justify-center">
-                <FaLaptopCode size={100} className="text-emerald-400 group-hover:scale-110 transition-transform" />
-              </div>
-              <div className="p-8">
-                <h3 className="text-3xl font-semibold mb-3">Lost &amp; Found Platform</h3>
-                <p className="text-zinc-400 mb-8 line-clamp-3">Help students find lost items and report found items in real-time.</p>
-                <div className="flex gap-2 flex-wrap mb-8">
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React Native</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiMongodb /> MongoDB</span>
-                </div>
-                <a href="https://github.com/feyyu120/ASTU_Student" target="_blank" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
-              </div>
-            </div>
-
-            {/* Project 2: Fertilizer Distribution */}
-            <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
-              <div className="h-64 bg-gradient-to-br from-emerald-950 to-black flex items-center justify-center">
-                <FaLeaf size={100} className="text-emerald-400 group-hover:scale-110 transition-transform" />
-              </div>
-              <div className="p-8">
-                <h3 className="text-3xl font-semibold mb-3">Fertilizer Distribution System</h3>
-                <p className="text-zinc-400 mb-8 line-clamp-3">Help farmers get fertilizer fairly and without challenge with proper delivery and an AI assistant for guidance.</p>
-                <div className="flex gap-2 flex-wrap mb-8">
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiMongodb /> MongoDB</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><FaCode /> AI Assistant</span>
-                </div>
-                <a href="https://github.com/feyyu120/fertilizer-distribution" target="_blank" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
-              </div>
-            </div>
-
-            {/* Project 3: AI Chatbot */}
-            <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
-              <div className="h-64 bg-gradient-to-br from-cyan-950 to-black flex items-center justify-center">
-                <FaTelegramPlane size={100} className="text-emerald-400 group-hover:scale-110 transition-transform" />
-              </div>
-              <div className="p-8">
-                <h3 className="text-3xl font-semibold mb-3">AI Chatbot</h3>
-                <p className="text-zinc-400 mb-8 line-clamp-3">RAG AI Intelligent conversational assistant built with React + Node.</p>
-                <div className="flex gap-2 flex-wrap mb-8">
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiMongodb /> MongoDB</span>
-                </div>
-                <a href="https://github.com/feyyu120/ChatBot" target="_blank" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
-              </div>
-            </div>
-
-            {/* Project 4: E-Commerce */}
-            <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
-              <div className="h-64 bg-gradient-to-br from-amber-950 to-black flex items-center justify-center">
-                <FaLaptopCode size={100} className="text-emerald-400 group-hover:scale-110 transition-transform" />
-              </div>
+              <img src="/project-ecommerce.jpg" alt="Online store sale products" className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" />
               <div className="p-8">
                 <h3 className="text-3xl font-semibold mb-3">E-Commerce App</h3>
                 <p className="text-zinc-400 mb-8 line-clamp-3">Full-featured online store with cart, payments, AI integration and mobile support.</p>
-                <div className="flex gap-2 flex-wrap mb-8">
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React Native</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiMongodb /> MongoDB</span>
-                </div>
-                <a href="https://github.com/feyyu120/E-commerce-APP" target="_blank" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
+                <a href="https://github.com/feyyu120/E-commerce-APP" target="_blank" rel="noreferrer" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
               </div>
             </div>
 
-            {/* Project 5: Campus Event */}
             <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
-              <div className="h-64 bg-gradient-to-br from-purple-950 to-black flex items-center justify-center">
-                <FaCalendarAlt size={100} className="text-emerald-400 group-hover:scale-110 transition-transform" />
-              </div>
+              <img src="/project-temaricom.jpg" alt="Students collaborating on a laptop" className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" />
               <div className="p-8">
-                <h3 className="text-3xl font-semibold mb-3">Campus Event Hub</h3>
-                <p className="text-zinc-400 mb-8 line-clamp-3">Helps students stay informed about internships, scholarships, and other useful campus events through a mobile app.</p>
-                <div className="flex gap-2 flex-wrap mb-8">
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiReact /> React Native</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiNodedotjs /> Node.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiExpress /> Express.js</span>
-                  <span className="px-6 py-3 bg-black rounded-2xl flex items-center gap-2"><SiMongodb /> MongoDB</span>
-                </div>
-                <a href="https://github.com/feyyu120/University-Event-Opportunity-Hub" target="_blank" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
+                <h3 className="text-3xl font-semibold mb-3">TemariCom</h3>
+                <p className="text-zinc-400 mb-8 line-clamp-3">Helping Ethiopian students access all the services they need in one place.</p>
+                <a href="https://github.com/feyyu120/TemariCom.git" target="_blank" rel="noreferrer" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
               </div>
             </div>
+
+            <div className="group bg-zinc-900 rounded-3xl overflow-hidden border border-transparent hover:border-emerald-400 transition-all">
+              <img src="/project-seedsage.jpg" alt="Agricultural fields at sunrise" className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="p-8">
+                <h3 className="text-3xl font-semibold mb-3">SeedSage</h3>
+                <p className="text-zinc-400 mb-8 line-clamp-3">Built a website for SeedSage, an agricultural company.</p>
+                <a href="https://github.com/feyyu120/SeedSage" target="_blank" rel="noreferrer" className="block w-full py-5 text-center bg-zinc-800 hover:bg-emerald-500 hover:text-black font-semibold rounded-2xl transition-all">View GitHub Repo →</a>
+              </div>
+            </div>
+          </div>
+          <div className="mt-12 text-center">
+            <a href="https://github.com/feyyu120" target="_blank" rel="noreferrer" className="inline-flex items-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-black font-semibold px-8 py-4 rounded-2xl transition-colors">
+              <FaGithub />
+              See all projects
+            </a>
           </div>
         </div>
       </section>
@@ -526,7 +466,6 @@ function App() {
             <a href="https://www.instagram.com/feyselyassink" target="_blank" className="hover:text-emerald-400">Instagram</a>
             <a href="https://t.me/feyyu2" target="_blank" className="hover:text-emerald-400">Telegram</a>
           </div>
-          <div>Made with 🔥 by Feysel Yassin</div>
         </div>
       </footer>
     </div>
